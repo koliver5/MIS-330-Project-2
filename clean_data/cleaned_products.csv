@@ -1,0 +1,195 @@
+product_id,title,category,price,discount_percentage,rating,stock,brand,sku,weight,warranty_info,shipping_info,availability_status,return_policy,min_order_qty
+1,Essence Mascara Lash Princess,Beauty,9.99,10.48,2.56,99,Essence,BEA-ESS-ESS-001,4,1 week warranty,Ships in 3-5 business days,In Stock,No return policy,48
+2,Eyeshadow Palette with Mirror,Beauty,19.99,18.19,2.86,34,Glamour Beauty,BEA-GLA-EYE-002,9,1 year warranty,Ships in 2 weeks,In Stock,7 days return policy,20
+3,Powder Canister,Beauty,14.99,9.84,4.64,89,Velvet Touch,BEA-VEL-POW-003,8,3 months warranty,Ships in 1-2 business days,In Stock,No return policy,22
+4,Red Lipstick,Beauty,12.99,12.16,4.36,91,Chic Cosmetics,BEA-CHI-LIP-004,1,3 year warranty,Ships in 1 week,In Stock,7 days return policy,40
+5,Red Nail Polish,Beauty,8.99,11.44,4.32,79,Nail Couture,BEA-NAI-NAI-005,8,1 month warranty,Ships overnight,In Stock,No return policy,22
+6,Calvin Klein CK One,Fragrances,49.99,1.89,4.37,29,Calvin Klein,FRA-CAL-CAL-006,7,1 week warranty,Ships overnight,In Stock,90 days return policy,9
+7,Chanel Coco Noir Eau De,Fragrances,129.99,16.51,4.26,58,Chanel,FRA-CHA-CHA-007,7,3 year warranty,Ships overnight,In Stock,No return policy,1
+8,Dior J'adore,Fragrances,89.99,14.72,3.8,98,Dior,FRA-DIO-DIO-008,4,1 week warranty,Ships in 2 weeks,In Stock,7 days return policy,10
+9,Dolce Shine Eau de,Fragrances,69.99,0.62,3.96,4,Dolce & Gabbana,FRA-DOL-DOL-009,6,3 year warranty,Ships in 1 month,Low Stock,7 days return policy,2
+10,Gucci Bloom Eau de,Fragrances,79.99,14.39,2.74,91,Gucci,FRA-GUC-GUC-010,7,6 months warranty,Ships overnight,In Stock,No return policy,2
+11,Annibale Colombo Bed,Furniture,1899.99,8.57,4.77,88,Annibale Colombo,FUR-ANN-ANN-011,10,1 year warranty,Ships in 1 month,In Stock,No return policy,1
+12,Annibale Colombo Sofa,Furniture,2499.99,14.4,3.92,60,Annibale Colombo,FUR-ANN-ANN-012,6,Lifetime warranty,Ships in 1 week,In Stock,7 days return policy,1
+13,Bedside Table African Cherry,Furniture,299.99,19.09,2.87,64,Furniture Co.,FUR-FUR-BED-013,2,5 year warranty,Ships overnight,In Stock,7 days return policy,3
+14,Knoll Saarinen Executive Conference Chair,Furniture,499.99,2.01,4.88,26,Knoll,FUR-KNO-KNO-014,10,2 year warranty,Ships overnight,In Stock,60 days return policy,5
+15,Wooden Bathroom Sink With Mirror,Furniture,799.99,8.8,3.59,7,Bath Trends,FUR-BAT-WOO-015,10,3 year warranty,Ships in 3-5 business days,Low Stock,60 days return policy,2
+16,Apple,Groceries,1.99,12.62,4.19,8,Unbranded,GRO-BRD-APP-016,9,3 year warranty,Ships in 2 weeks,In Stock,90 days return policy,7
+17,Beef Steak,Groceries,12.99,9.61,4.47,86,Unbranded,GRO-BRD-BEE-017,10,3 year warranty,Ships overnight,In Stock,60 days return policy,43
+18,Cat Food,Groceries,8.99,9.58,3.13,46,Unbranded,GRO-BRD-FOO-018,10,1 year warranty,Ships overnight,In Stock,No return policy,18
+19,Chicken Meat,Groceries,9.99,13.7,3.19,97,Unbranded,GRO-BRD-CHI-019,1,1 year warranty,Ships in 1 month,In Stock,7 days return policy,22
+20,Cooking Oil,Groceries,4.99,9.33,4.8,10,Unbranded,GRO-BRD-COO-020,5,Lifetime warranty,Ships in 1-2 business days,In Stock,30 days return policy,46
+21,Cucumber,Groceries,1.49,0.16,4.07,84,Unbranded,GRO-BRD-CUC-021,4,2 year warranty,Ships in 1-2 business days,In Stock,7 days return policy,2
+22,Dog Food,Groceries,10.99,10.27,4.55,71,Unbranded,GRO-BRD-FOO-022,10,No warranty,Ships in 1-2 business days,In Stock,60 days return policy,43
+23,Eggs,Groceries,2.99,11.05,2.53,9,Unbranded,GRO-BRD-EGG-023,2,1 week warranty,Ships in 1 week,In Stock,No return policy,32
+24,Fish Steak,Groceries,14.99,4.23,3.78,74,Unbranded,GRO-BRD-FIS-024,6,1 month warranty,Ships in 3-5 business days,In Stock,60 days return policy,50
+25,Green Bell Pepper,Groceries,1.29,0.16,3.25,33,Unbranded,GRO-BRD-GRE-025,2,1 month warranty,Ships in 1 week,In Stock,30 days return policy,12
+26,Green Chili Pepper,Groceries,0.99,1.0,3.66,3,Unbranded,GRO-BRD-GRE-026,7,2 year warranty,Ships in 1 week,Low Stock,30 days return policy,39
+27,Honey Jar,Groceries,6.99,14.4,3.97,34,Unbranded,GRO-BRD-HON-027,2,1 month warranty,Ships in 1-2 business days,In Stock,90 days return policy,47
+28,Ice Cream,Groceries,5.49,8.69,3.39,27,Unbranded,GRO-BRD-CRE-028,1,1 month warranty,Ships in 2 weeks,In Stock,No return policy,42
+29,Juice,Groceries,3.99,12.06,3.94,50,Unbranded,GRO-BRD-JUI-029,1,6 months warranty,Ships in 1 week,In Stock,No return policy,25
+30,Kiwi,Groceries,2.49,15.22,4.93,99,Unbranded,GRO-BRD-KIW-030,5,6 months warranty,Ships overnight,In Stock,7 days return policy,30
+31,Lemon,Groceries,0.79,9.7,3.53,31,Unbranded,GRO-BRD-LEM-031,3,No warranty,Ships in 1 month,In Stock,7 days return policy,29
+32,Milk,Groceries,3.49,13.74,2.61,27,Unbranded,GRO-BRD-MIL-032,5,3 year warranty,Ships in 2 weeks,In Stock,7 days return policy,5
+33,Mulberry,Groceries,4.99,12.87,4.95,99,Unbranded,GRO-BRD-MUL-033,5,2 year warranty,Ships in 1 week,In Stock,No return policy,43
+34,Nescafe Coffee,Groceries,7.99,1.59,4.82,57,Unbranded,GRO-BRD-NES-034,6,1 year warranty,Ships in 1-2 business days,In Stock,30 days return policy,8
+35,Potatoes,Groceries,2.29,5.38,4.81,13,Unbranded,GRO-BRD-POT-035,9,3 year warranty,Ships in 3-5 business days,In Stock,90 days return policy,9
+36,Protein Powder,Groceries,19.99,7.59,4.18,80,Unbranded,GRO-BRD-PRO-036,9,1 week warranty,Ships in 1 month,In Stock,No return policy,6
+37,Red Onions,Groceries,1.99,9.9,4.2,82,Unbranded,GRO-BRD-ONI-037,9,1 month warranty,Ships in 3-5 business days,In Stock,7 days return policy,8
+38,Rice,Groceries,5.99,9.29,3.18,59,Unbranded,GRO-BRD-RIC-038,5,6 months warranty,Ships overnight,In Stock,No return policy,20
+39,Soft Drinks,Groceries,1.99,17.48,4.75,53,Unbranded,GRO-BRD-SOF-039,9,6 months warranty,Ships in 2 weeks,In Stock,7 days return policy,10
+40,Strawberry,Groceries,3.99,1.12,3.08,46,Unbranded,GRO-BRD-STR-040,1,1 week warranty,Ships in 1-2 business days,In Stock,No return policy,12
+41,Tissue Paper Box,Groceries,2.49,13.28,2.69,86,Unbranded,GRO-BRD-TIS-041,1,No warranty,Ships in 1-2 business days,In Stock,90 days return policy,44
+42,Water,Groceries,0.99,14.92,4.96,53,Unbranded,GRO-BRD-WAT-042,4,3 months warranty,Ships in 1 month,In Stock,7 days return policy,28
+43,Decoration Swing,Home-Decoration,59.99,10.41,3.16,47,Unbranded,HOM-BRD-DEC-043,4,1 week warranty,Ships in 1 month,In Stock,90 days return policy,8
+44,Family Tree Photo Frame,Home-Decoration,29.99,14.87,4.53,77,Unbranded,HOM-BRD-FAM-044,1,1 month warranty,Ships in 2 weeks,In Stock,No return policy,15
+45,House Showpiece Plant,Home-Decoration,39.99,7.46,4.67,28,Unbranded,HOM-BRD-HOU-045,8,1 year warranty,Ships in 1 week,In Stock,No return policy,3
+46,Plant Pot,Home-Decoration,14.99,6.84,3.01,59,Unbranded,HOM-BRD-PLA-046,9,Lifetime warranty,Ships in 3-5 business days,In Stock,30 days return policy,31
+47,Table Lamp,Home-Decoration,49.99,7.09,3.55,9,Unbranded,HOM-BRD-TAB-047,4,3 months warranty,Ships in 1-2 business days,In Stock,90 days return policy,2
+48,Bamboo Spatula,Kitchen-Accessories,7.99,2.84,3.27,37,Unbranded,KIT-BRD-BAM-048,3,1 month warranty,Ships overnight,In Stock,60 days return policy,29
+49,Black Aluminium Cup,Kitchen-Accessories,5.99,15.65,4.46,75,Unbranded,KIT-BRD-BLA-049,7,1 year warranty,Ships overnight,In Stock,30 days return policy,48
+50,Black Whisk,Kitchen-Accessories,9.99,10.24,3.9,73,Unbranded,KIT-BRD-BLA-050,1,3 months warranty,Ships in 1 month,In Stock,30 days return policy,40
+51,Boxed Blender,Kitchen-Accessories,39.99,7.26,4.56,9,Unbranded,KIT-BRD-BOX-051,1,5 year warranty,Ships in 1-2 business days,In Stock,7 days return policy,4
+52,Carbon Steel Wok,Kitchen-Accessories,29.99,6.53,4.05,40,Unbranded,KIT-BRD-CAR-052,2,2 year warranty,Ships in 1-2 business days,In Stock,7 days return policy,9
+53,Chopping Board,Kitchen-Accessories,12.99,8.03,3.7,14,Unbranded,KIT-BRD-CHO-053,2,3 months warranty,Ships in 2 weeks,In Stock,No return policy,5
+54,Citrus Squeezer Yellow,Kitchen-Accessories,8.99,12.1,4.63,22,Unbranded,KIT-BRD-CIT-054,2,2 year warranty,Ships in 3-5 business days,In Stock,60 days return policy,38
+55,Egg Slicer,Kitchen-Accessories,6.99,14.76,3.09,40,Unbranded,KIT-BRD-SLI-055,2,1 week warranty,Ships in 1 month,In Stock,No return policy,32
+56,Electric Stove,Kitchen-Accessories,49.99,14.04,4.11,21,Unbranded,KIT-BRD-ELE-056,5,2 year warranty,Ships in 1 week,In Stock,7 days return policy,8
+57,Fine Mesh Strainer,Kitchen-Accessories,9.99,3.5,3.04,85,Unbranded,KIT-BRD-FIN-057,9,1 month warranty,Ships overnight,In Stock,7 days return policy,43
+58,Fork,Kitchen-Accessories,3.99,8.07,3.11,7,Unbranded,KIT-BRD-FOR-058,9,No warranty,Ships in 1 month,In Stock,No return policy,36
+59,Glass,Kitchen-Accessories,4.99,7.92,4.02,46,Unbranded,KIT-BRD-GLA-059,10,3 year warranty,Ships overnight,In Stock,7 days return policy,17
+60,Grater Black,Kitchen-Accessories,10.99,3.56,3.21,84,Unbranded,KIT-BRD-GRA-060,3,1 month warranty,Ships in 1 week,In Stock,60 days return policy,5
+61,Hand Blender,Kitchen-Accessories,34.99,17.02,3.86,84,Unbranded,KIT-BRD-HAN-061,5,1 year warranty,Ships in 1 week,In Stock,No return policy,11
+62,Ice Cube Tray,Kitchen-Accessories,5.99,0.63,4.71,13,Unbranded,KIT-BRD-CUB-062,3,1 month warranty,Ships overnight,In Stock,No return policy,16
+63,Kitchen Sieve,Kitchen-Accessories,7.99,18.91,3.09,68,Unbranded,KIT-BRD-KIT-063,5,1 month warranty,Ships overnight,In Stock,No return policy,5
+64,Knife,Kitchen-Accessories,14.99,18.86,3.26,7,Unbranded,KIT-BRD-KNI-064,3,1 month warranty,Ships in 1 week,Low Stock,7 days return policy,50
+65,Lunch Box,Kitchen-Accessories,12.99,10.34,4.93,94,Unbranded,KIT-BRD-LUN-065,9,5 year warranty,Ships in 1-2 business days,In Stock,30 days return policy,39
+66,Microwave Oven,Kitchen-Accessories,89.99,12.13,4.82,59,Unbranded,KIT-BRD-MIC-066,9,1 year warranty,Ships in 1 week,In Stock,7 days return policy,4
+67,Mug Tree Stand,Kitchen-Accessories,15.99,9.25,2.64,88,Unbranded,KIT-BRD-TRE-067,3,1 year warranty,Ships in 1 month,In Stock,30 days return policy,45
+68,Pan,Kitchen-Accessories,24.99,3.0,2.79,90,Unbranded,KIT-BRD-PRD-068,8,1 year warranty,Ships in 3-5 business days,In Stock,30 days return policy,17
+69,Plate,Kitchen-Accessories,3.99,7.31,3.65,66,Unbranded,KIT-BRD-PLA-069,4,1 year warranty,Ships in 1-2 business days,In Stock,90 days return policy,6
+70,Red Tongs,Kitchen-Accessories,6.99,14.52,4.42,82,Unbranded,KIT-BRD-TON-070,7,No warranty,Ships in 1 week,In Stock,30 days return policy,23
+71,Silver Pot With Glass Cap,Kitchen-Accessories,39.99,5.7,3.22,40,Unbranded,KIT-BRD-SIL-071,7,1 year warranty,Ships in 1 month,In Stock,90 days return policy,10
+72,Slotted Turner,Kitchen-Accessories,8.99,13.35,3.4,88,Unbranded,KIT-BRD-SLO-072,8,Lifetime warranty,Ships in 1-2 business days,In Stock,7 days return policy,34
+73,Spice Rack,Kitchen-Accessories,19.99,12.09,4.87,79,Unbranded,KIT-BRD-SPI-073,7,1 week warranty,Ships overnight,In Stock,7 days return policy,18
+74,Spoon,Kitchen-Accessories,4.99,1.53,4.03,59,Unbranded,KIT-BRD-SPO-074,6,1 year warranty,Ships in 1-2 business days,In Stock,90 days return policy,15
+75,Tray,Kitchen-Accessories,16.99,7.48,4.62,71,Unbranded,KIT-BRD-TRA-075,10,5 year warranty,Ships in 2 weeks,In Stock,7 days return policy,23
+76,Wooden Rolling Pin,Kitchen-Accessories,11.99,9.75,2.92,80,Unbranded,KIT-BRD-WOO-076,7,3 year warranty,Ships in 2 weeks,In Stock,30 days return policy,11
+77,Yellow Peeler,Kitchen-Accessories,5.99,12.48,4.24,35,Unbranded,KIT-BRD-YEL-077,7,1 month warranty,Ships in 3-5 business days,In Stock,90 days return policy,6
+78,Apple MacBook Pro 14 Inch Space Grey,Laptops,1999.99,4.69,3.65,24,Apple,LAP-APP-APP-078,9,3 year warranty,Ships in 2 weeks,In Stock,90 days return policy,1
+79,Asus Zenbook Pro Dual Screen Laptop,Laptops,1799.99,11.14,3.95,45,Asus,LAP-ASU-ASU-079,9,3 year warranty,Ships in 1 month,In Stock,7 days return policy,1
+80,Huawei Matebook X Pro,Laptops,1399.99,9.38,4.98,75,Huawei,LAP-HUA-HUA-080,9,No warranty,Ships overnight,In Stock,60 days return policy,1
+81,Lenovo Yoga 920,Laptops,1099.99,6.55,2.86,40,Lenovo,LAP-LEN-LEN-081,9,6 months warranty,Ships in 2 weeks,In Stock,No return policy,1
+82,New DELL XPS 13 9300 Laptop,Laptops,1499.99,11.89,2.67,74,Dell,LAP-DEL-DEL-082,2,2 year warranty,Ships in 2 weeks,In Stock,60 days return policy,1
+83,Blue & Black Check Shirt,Mens-Shirts,29.99,15.35,3.64,38,Fashion Trends,MEN-FAS-BLU-083,4,3 year warranty,Ships in 3-5 business days,In Stock,30 days return policy,18
+84,Gigabyte Aorus Men Tshirt,Mens-Shirts,24.99,0.94,3.18,90,Gigabyte,MEN-GIG-GIG-084,4,3 year warranty,Ships overnight,In Stock,30 days return policy,16
+85,Man Plaid Shirt,Mens-Shirts,34.99,19.5,3.46,82,Classic Wear,MEN-CLA-PLA-085,3,1 week warranty,Ships in 1-2 business days,In Stock,7 days return policy,13
+86,Man Short Sleeve Shirt,Mens-Shirts,19.99,6.83,2.9,2,Casual Comfort,MEN-CAS-SHO-086,2,3 year warranty,Ships in 2 weeks,Low Stock,30 days return policy,4
+87,Men Check Shirt,Mens-Shirts,27.99,11.38,2.72,95,Urban Chic,MEN-URB-CHE-087,10,No warranty,Ships in 1-2 business days,In Stock,30 days return policy,12
+88,Nike Air Jordan 1 Red And Black,Mens-Shoes,149.99,4.12,4.77,7,Nike,MEN-NIK-NIK-088,3,1 year warranty,Ships in 1 week,In Stock,No return policy,1
+89,Nike Baseball Cleats,Mens-Shoes,79.99,18.04,3.88,12,Nike,MEN-NIK-NIK-089,9,6 months warranty,Ships in 2 weeks,In Stock,No return policy,3
+90,Puma Future Rider Trainers,Mens-Shoes,89.99,4.2,4.9,90,Puma,MEN-PUM-PUM-090,6,5 year warranty,Ships in 1-2 business days,In Stock,90 days return policy,10
+91,Sports Sneakers Off White & Red,Mens-Shoes,119.99,4.97,4.77,17,Off White,MEN-OFF-SPO-091,7,1 week warranty,Ships in 3-5 business days,In Stock,30 days return policy,5
+92,Sports Sneakers Off White Red,Mens-Shoes,109.99,0.04,4.69,62,Off White,MEN-OFF-SPO-092,9,3 months warranty,Ships overnight,In Stock,60 days return policy,3
+93,Brown Leather Belt Watch,Mens-Watches,89.99,5.99,4.19,32,Fashion Timepieces,MEN-FAS-BRO-093,10,1 year warranty,Ships in 1 month,In Stock,30 days return policy,7
+94,Longines Master Collection,Mens-Watches,1499.99,17.24,3.87,100,Longines,MEN-LON-LON-094,4,1 week warranty,Ships in 1-2 business days,In Stock,7 days return policy,1
+95,Rolex Cellini Date Black Dial,Mens-Watches,8999.99,8.88,4.97,40,Rolex,MEN-ROL-ROL-095,2,3 months warranty,Ships in 1 week,In Stock,90 days return policy,1
+96,Rolex Cellini Moonphase,Mens-Watches,12999.99,17.52,2.58,36,Rolex,MEN-ROL-ROL-096,2,6 months warranty,Ships overnight,In Stock,7 days return policy,1
+97,Rolex Datejust,Mens-Watches,10999.99,3.73,3.66,86,Rolex,MEN-ROL-ROL-097,4,2 year warranty,Ships in 1 month,In Stock,7 days return policy,1
+98,Rolex Submariner Watch,Mens-Watches,13999.99,5.05,2.69,55,Rolex,MEN-ROL-ROL-098,4,5 year warranty,Ships in 1 month,In Stock,90 days return policy,1
+99,Amazon Echo Plus,Mobile-Accessories,99.99,12.07,4.99,61,Amazon,MOB-AMA-AMA-099,5,6 months warranty,Ships in 1 week,In Stock,7 days return policy,9
+100,Apple Airpods,Mobile-Accessories,129.99,15.54,4.15,67,Apple,MOB-APP-APP-100,4,3 year warranty,Ships in 3-5 business days,In Stock,No return policy,4
+101,Apple AirPods Max Silver,Mobile-Accessories,549.99,13.67,3.47,59,Apple,MOB-APP-APP-101,2,No warranty,Ships in 2 weeks,In Stock,No return policy,1
+102,Apple Airpower Wireless Charger,Mobile-Accessories,79.99,4.48,3.68,1,Apple,MOB-APP-APP-102,5,2 year warranty,Ships in 1 week,Low Stock,90 days return policy,7
+103,Apple HomePod Mini Cosmic Grey,Mobile-Accessories,99.99,18.1,4.62,27,Apple,MOB-APP-APP-103,10,3 months warranty,Ships in 1 month,In Stock,90 days return policy,8
+104,Apple iPhone Charger,Mobile-Accessories,19.99,18.52,4.15,31,Apple,MOB-APP-APP-104,1,1 year warranty,Ships in 2 weeks,In Stock,90 days return policy,14
+105,Apple MagSafe Battery Pack,Mobile-Accessories,99.99,17.17,3.62,1,Apple,MOB-APP-APP-105,6,2 year warranty,Ships overnight,Low Stock,No return policy,4
+106,Apple Watch Series 4 Gold,Mobile-Accessories,349.99,12.02,2.74,33,Apple,MOB-APP-APP-106,6,6 months warranty,Ships in 1 month,In Stock,No return policy,3
+107,Beats Flex Wireless Earphones,Mobile-Accessories,49.99,5.73,4.24,50,Beats,MOB-BEA-BEA-107,8,1 year warranty,Ships in 1-2 business days,In Stock,7 days return policy,17
+108,iPhone 12 Silicone Case with MagSafe Plum,Mobile-Accessories,29.99,13.85,3.62,69,Apple,MOB-APP-IPH-108,7,3 months warranty,Ships in 3-5 business days,In Stock,90 days return policy,4
+109,Monopod,Mobile-Accessories,19.99,8.58,4.43,48,TechGear,MOB-TEC-MON-109,10,1 year warranty,Ships in 1-2 business days,In Stock,60 days return policy,30
+110,Selfie Lamp with iPhone,Mobile-Accessories,14.99,19.4,3.55,58,GadgetMaster,MOB-GAD-SEL-110,10,Lifetime warranty,Ships in 2 weeks,In Stock,60 days return policy,22
+111,Selfie Stick Monopod,Mobile-Accessories,12.99,19.12,3.88,11,SnapTech,MOB-SNA-SEL-111,2,3 year warranty,Ships in 1-2 business days,In Stock,30 days return policy,8
+112,TV Studio Camera Pedestal,Mobile-Accessories,499.99,8.31,2.78,15,ProVision,MOB-PRO-STU-112,4,3 months warranty,Ships in 1-2 business days,In Stock,7 days return policy,1
+113,Generic Motorcycle,Motorcycle,3999.99,12.1,4.91,34,Generic Motors,MOT-GEN-GEN-113,8,1 year warranty,Ships in 2 weeks,In Stock,7 days return policy,1
+114,Kawasaki Z800,Motorcycle,8999.99,9.77,3.98,52,Kawasaki,MOT-KAW-KAW-114,9,Lifetime warranty,Ships in 3-5 business days,In Stock,90 days return policy,1
+115,MotoGP CI.H1,Motorcycle,14999.99,6.92,2.97,10,MotoGP,MOT-MOT-MOT-115,1,1 month warranty,Ships in 3-5 business days,In Stock,30 days return policy,1
+116,Scooter Motorcycle,Motorcycle,2999.99,6.27,2.53,84,ScootMaster,MOT-SCO-SCO-116,7,5 year warranty,Ships overnight,In Stock,7 days return policy,1
+117,Sportbike Motorcycle,Motorcycle,7499.99,11.58,3.94,0,SpeedMaster,MOT-SPE-SPO-117,10,5 year warranty,Ships in 2 weeks,Out of Stock,30 days return policy,1
+118,Attitude Super Leaves Hand Soap,Skin-Care,8.99,18.49,3.19,94,Attitude,SKI-ATT-ATT-118,1,6 months warranty,Ships overnight,In Stock,60 days return policy,41
+119,Olay Ultra Moisture Shea Butter Body Wash,Skin-Care,12.99,16.39,4.51,34,Olay,SKI-OLA-OLA-119,4,1 year warranty,Ships in 1-2 business days,In Stock,30 days return policy,33
+120,Vaseline Men Body and Face Lotion,Skin-Care,9.99,13.39,3.16,95,Vaseline,SKI-VAS-VAS-120,4,Lifetime warranty,Ships overnight,In Stock,90 days return policy,9
+121,iPhone 5s,Smartphones,199.99,12.91,2.83,25,Apple,SMA-APP-IPH-121,2,Lifetime warranty,Ships in 1 month,In Stock,60 days return policy,3
+122,iPhone 6,Smartphones,299.99,6.69,3.41,60,Apple,SMA-APP-IPH-122,7,1 month warranty,Ships overnight,In Stock,7 days return policy,5
+123,iPhone 13 Pro,Smartphones,1099.99,9.37,4.12,56,Apple,SMA-APP-IPH-123,8,3 year warranty,Ships in 2 weeks,In Stock,7 days return policy,1
+124,iPhone X,Smartphones,899.99,19.59,2.51,37,Apple,SMA-APP-IPH-124,1,3 months warranty,Ships in 3-5 business days,In Stock,7 days return policy,2
+125,Oppo A57,Smartphones,249.99,2.43,3.94,19,Oppo,SMA-OPP-OPP-125,5,Lifetime warranty,Ships in 3-5 business days,In Stock,90 days return policy,3
+126,Oppo F19 Pro Plus,Smartphones,399.99,18.64,3.51,78,Oppo,SMA-OPP-OPP-126,6,3 year warranty,Ships in 1 week,In Stock,90 days return policy,1
+127,Oppo K1,Smartphones,299.99,18.29,4.25,55,Oppo,SMA-OPP-OPP-127,5,1 month warranty,Ships in 1-2 business days,In Stock,30 days return policy,5
+128,Realme C35,Smartphones,149.99,15.3,4.2,48,Realme,SMA-REA-REA-128,2,3 year warranty,Ships overnight,In Stock,90 days return policy,3
+129,Realme X,Smartphones,299.99,6.95,3.7,12,Realme,SMA-REA-REA-129,4,1 month warranty,Ships in 3-5 business days,In Stock,No return policy,3
+130,Realme XT,Smartphones,349.99,11.51,4.58,80,Realme,SMA-REA-REA-130,3,3 year warranty,Ships in 1 month,In Stock,60 days return policy,3
+131,Samsung Galaxy S7,Smartphones,299.99,19.55,3.3,67,Samsung,SMA-SAM-SAM-131,10,3 months warranty,Ships in 3-5 business days,In Stock,No return policy,1
+132,Samsung Galaxy S8,Smartphones,499.99,19.45,4.4,0,Samsung,SMA-SAM-SAM-132,6,2 year warranty,Ships in 1 week,Out of Stock,No return policy,4
+133,Samsung Galaxy S10,Smartphones,699.99,5.59,3.06,19,Samsung,SMA-SAM-SAM-133,9,No warranty,Ships in 2 weeks,In Stock,30 days return policy,2
+134,Vivo S1,Smartphones,249.99,10.17,3.5,50,Vivo,SMA-VIV-VIV-134,4,6 months warranty,Ships in 3-5 business days,In Stock,7 days return policy,1
+135,Vivo V9,Smartphones,299.99,17.67,3.6,82,Vivo,SMA-VIV-VIV-135,4,2 year warranty,Ships in 1 month,In Stock,60 days return policy,2
+136,Vivo X21,Smartphones,499.99,17.41,4.26,7,Vivo,SMA-VIV-VIV-136,10,1 year warranty,Ships in 1-2 business days,In Stock,60 days return policy,3
+137,American Football,Sports-Accessories,19.99,4.93,4.91,53,Unbranded,SPO-BRD-AME-137,2,6 months warranty,Ships in 1 month,In Stock,90 days return policy,1
+138,Baseball Ball,Sports-Accessories,8.99,1.71,2.57,100,Unbranded,SPO-BRD-BAS-138,5,6 months warranty,Ships in 1 week,In Stock,30 days return policy,11
+139,Baseball Glove,Sports-Accessories,24.99,2.9,3.96,22,Unbranded,SPO-BRD-BAS-139,1,Lifetime warranty,Ships in 2 weeks,In Stock,90 days return policy,8
+140,Basketball,Sports-Accessories,14.99,7.44,4.66,75,Unbranded,SPO-BRD-BAS-140,7,1 year warranty,Ships in 1 week,In Stock,90 days return policy,11
+141,Basketball Rim,Sports-Accessories,39.99,7.74,4.6,43,Unbranded,SPO-BRD-BAS-141,1,3 months warranty,Ships overnight,In Stock,No return policy,9
+142,Cricket Ball,Sports-Accessories,12.99,8.63,3.53,30,Unbranded,SPO-BRD-CRI-142,7,3 year warranty,Ships in 3-5 business days,In Stock,7 days return policy,11
+143,Cricket Bat,Sports-Accessories,29.99,3.29,3.17,98,Unbranded,SPO-BRD-CRI-143,10,1 year warranty,Ships in 1-2 business days,In Stock,No return policy,16
+144,Cricket Helmet,Sports-Accessories,44.99,9.64,4.69,10,Unbranded,SPO-BRD-CRI-144,10,Lifetime warranty,Ships overnight,In Stock,60 days return policy,4
+145,Cricket Wicket,Sports-Accessories,29.99,16.93,4.73,25,Unbranded,SPO-BRD-CRI-145,5,3 months warranty,Ships overnight,In Stock,No return policy,20
+146,Feather Shuttlecock,Sports-Accessories,5.99,2.95,2.85,95,Unbranded,SPO-BRD-FEA-146,4,3 year warranty,Ships in 1-2 business days,In Stock,60 days return policy,30
+147,Football,Sports-Accessories,17.99,5.15,3.28,96,Unbranded,SPO-BRD-FOO-147,1,Lifetime warranty,Ships overnight,In Stock,7 days return policy,27
+148,Golf Ball,Sports-Accessories,9.99,17.37,4.3,84,Unbranded,SPO-BRD-GOL-148,3,1 year warranty,Ships in 3-5 business days,In Stock,No return policy,40
+149,Iron Golf,Sports-Accessories,49.99,6.53,4.41,90,Unbranded,SPO-BRD-IRO-149,2,3 months warranty,Ships in 2 weeks,In Stock,7 days return policy,8
+150,Metal Baseball Bat,Sports-Accessories,29.99,19.51,4.66,16,Unbranded,SPO-BRD-MET-150,7,3 year warranty,Ships in 1 week,In Stock,60 days return policy,9
+151,Tennis Ball,Sports-Accessories,6.99,11.76,4.06,28,Unbranded,SPO-BRD-TEN-151,3,5 year warranty,Ships in 1 week,In Stock,7 days return policy,6
+152,Tennis Racket,Sports-Accessories,49.99,19.61,4.03,6,Unbranded,SPO-BRD-TEN-152,7,5 year warranty,Ships overnight,Low Stock,7 days return policy,5
+153,Volleyball,Sports-Accessories,11.99,12.25,3.84,0,Unbranded,SPO-BRD-VOL-153,3,1 week warranty,Ships in 1 week,Out of Stock,90 days return policy,44
+154,Black Sun Glasses,Sunglasses,29.99,4.94,4.41,60,Fashion Shades,SUN-FAS-BLA-154,1,No warranty,Ships in 1-2 business days,In Stock,7 days return policy,17
+155,Classic Sun Glasses,Sunglasses,24.99,4.94,3.86,1,Fashion Shades,SUN-FAS-CLA-155,8,6 months warranty,Ships in 1 month,Low Stock,90 days return policy,18
+156,Green and Black Glasses,Sunglasses,34.99,1.01,4.55,24,Fashion Shades,SUN-FAS-GRE-156,7,1 year warranty,Ships overnight,In Stock,30 days return policy,15
+157,Party Glasses,Sunglasses,19.99,11.22,2.79,86,Fashion Fun,SUN-FAS-PAR-157,9,3 months warranty,Ships overnight,In Stock,7 days return policy,39
+158,Sunglasses,Sunglasses,22.99,1.51,3.02,27,Fashion Shades,SUN-FAS-SUN-158,1,3 year warranty,Ships in 3-5 business days,In Stock,60 days return policy,8
+159,iPad Mini 2021 Starlight,Tablets,499.99,3.64,3.18,47,Apple,TAB-APP-IPA-159,5,2 year warranty,Ships in 1-2 business days,In Stock,No return policy,3
+160,Samsung Galaxy Tab S8 Plus Grey,Tablets,599.99,13.31,4.68,62,Samsung,TAB-SAM-SAM-160,1,3 months warranty,Ships in 2 weeks,In Stock,7 days return policy,1
+161,Samsung Galaxy Tab White,Tablets,349.99,18.2,3.72,92,Samsung,TAB-SAM-SAM-161,5,3 months warranty,Ships overnight,In Stock,7 days return policy,5
+162,Blue Frock,Tops,29.99,12.13,4.17,52,Unbranded,TOP-BRD-BLU-162,5,Lifetime warranty,Ships in 2 weeks,In Stock,60 days return policy,4
+163,Girl Summer Dress,Tops,19.99,19.2,4.77,43,Unbranded,TOP-BRD-GIR-163,5,Lifetime warranty,Ships in 1 month,In Stock,60 days return policy,46
+164,Gray Dress,Tops,34.99,14.28,2.72,55,Unbranded,TOP-BRD-GRA-164,1,1 month warranty,Ships in 1 month,In Stock,90 days return policy,13
+165,Short Frock,Tops,24.99,13.45,3.23,22,Unbranded,TOP-BRD-SHO-165,10,1 year warranty,Ships in 1-2 business days,In Stock,30 days return policy,5
+166,Tartan Dress,Tops,39.99,12.95,4.05,73,Unbranded,TOP-BRD-TAR-166,8,1 month warranty,Ships overnight,In Stock,No return policy,1
+167,300 Touring,Vehicle,28999.99,3.98,4.05,54,Chrysler,VEH-CHR-TOU-167,9,3 year warranty,Ships in 2 weeks,In Stock,30 days return policy,1
+168,Charger SXT RWD,Vehicle,32999.99,8.23,2.58,57,Dodge,VEH-DOD-CHA-168,6,1 month warranty,Ships in 3-5 business days,In Stock,No return policy,1
+169,Dodge Hornet GT Plus,Vehicle,24999.99,2.63,2.65,82,Dodge,VEH-DOD-DOD-169,8,1 year warranty,Ships in 1 month,In Stock,60 days return policy,1
+170,Durango SXT RWD,Vehicle,36999.99,16.44,4.07,95,Dodge,VEH-DOD-DUR-170,1,2 year warranty,Ships in 1 month,In Stock,30 days return policy,1
+171,Pacifica Touring,Vehicle,31999.99,14.76,3.62,53,Chrysler,VEH-CHR-PAC-171,9,1 month warranty,Ships overnight,In Stock,60 days return policy,1
+172,Blue Women's Handbag,Womens-Bags,49.99,17.88,2.92,76,Fashionista,WOM-FAS-BLU-172,7,1 year warranty,Ships in 1 week,In Stock,7 days return policy,5
+173,Heshe Women's Leather Bag,Womens-Bags,129.99,3.87,4.92,99,Heshe,WOM-HES-HES-173,3,5 year warranty,Ships overnight,In Stock,90 days return policy,5
+174,Prada Women Bag,Womens-Bags,599.99,14.09,2.71,75,Prada,WOM-PRA-PRA-174,4,3 year warranty,Ships in 1-2 business days,In Stock,60 days return policy,1
+175,White Faux Leather Backpack,Womens-Bags,39.99,15.2,3.36,39,Urban Chic,WOM-URB-WHI-175,7,2 year warranty,Ships in 1 week,In Stock,90 days return policy,7
+176,Women Handbag Black,Womens-Bags,59.99,11.63,2.89,11,Elegance Collection,WOM-ELE-WOM-176,6,Lifetime warranty,Ships in 1 month,In Stock,60 days return policy,9
+177,Black Women's Gown,Womens-Dresses,129.99,10.48,3.64,25,Unbranded,WOM-BRD-BLA-177,2,Lifetime warranty,Ships in 1 week,In Stock,No return policy,5
+178,Corset Leather With Skirt,Womens-Dresses,89.99,16.26,3.05,30,Unbranded,WOM-BRD-COR-178,1,2 year warranty,Ships overnight,In Stock,30 days return policy,3
+179,Corset With Black Skirt,Womens-Dresses,79.99,15.06,4.52,33,Unbranded,WOM-BRD-COR-179,7,1 month warranty,Ships in 1 week,In Stock,No return policy,5
+180,Dress Pea,Womens-Dresses,49.99,17.68,4.88,6,Unbranded,WOM-BRD-DRE-180,1,2 year warranty,Ships overnight,Low Stock,90 days return policy,6
+181,Marni Red & Black Suit,Womens-Dresses,179.99,19.02,4.48,62,Unbranded,WOM-BRD-MAR-181,3,5 year warranty,Ships in 2 weeks,In Stock,90 days return policy,2
+182,Green Crystal Earring,Womens-Jewellery,29.99,15.24,3.96,54,Unbranded,WOM-BRD-GRE-182,2,5 year warranty,Ships in 3-5 business days,In Stock,60 days return policy,15
+183,Green Oval Earring,Womens-Jewellery,24.99,15.18,3.57,73,Unbranded,WOM-BRD-GRE-183,10,3 months warranty,Ships in 3-5 business days,In Stock,60 days return policy,19
+184,Tropical Earring,Womens-Jewellery,19.99,0.76,4.4,1,Unbranded,WOM-BRD-TRO-184,3,3 year warranty,Ships in 1-2 business days,Low Stock,7 days return policy,31
+185,Black & Brown Slipper,Womens-Shoes,19.99,3.33,2.53,3,Comfort Trends,WOM-COM-BLA-185,5,Lifetime warranty,Ships in 1 month,Low Stock,60 days return policy,47
+186,Calvin Klein Heel Shoes,Womens-Shoes,79.99,3.19,4.92,93,Calvin Klein,WOM-CAL-CAL-186,6,2 year warranty,Ships in 1 week,In Stock,60 days return policy,6
+187,Golden Shoes Woman,Womens-Shoes,49.99,13.93,3.26,88,Fashion Diva,WOM-FAS-GOL-187,4,6 months warranty,Ships in 2 weeks,In Stock,7 days return policy,7
+188,Pampi Shoes,Womens-Shoes,29.99,14.14,3.05,49,Pampi,WOM-PAM-PAM-188,7,No warranty,Ships in 1 week,In Stock,60 days return policy,12
+189,Red Shoes,Womens-Shoes,34.99,17.69,3.25,7,Fashion Express,WOM-FAS-SHO-189,10,No warranty,Ships in 1 month,Low Stock,60 days return policy,8
+190,IWC Ingenieur Automatic Steel,Womens-Watches,4999.99,9.45,2.93,90,IWC,WOM-IWC-ING-190,3,1 year warranty,Ships overnight,In Stock,No return policy,1
+191,Rolex Cellini Moonphase,Womens-Watches,15999.99,4.11,3.83,52,Rolex,WOM-ROL-ROL-191,10,1 month warranty,Ships in 1 week,In Stock,30 days return policy,1
+192,Rolex Datejust Women,Womens-Watches,10999.99,15.94,2.86,4,Rolex,WOM-ROL-ROL-192,3,5 year warranty,Ships in 2 weeks,Low Stock,No return policy,1
+193,Watch Gold for Women,Womens-Watches,799.99,18.34,4.24,0,Fashion Gold,WOM-FAS-WAT-193,1,2 year warranty,Ships in 1-2 business days,Out of Stock,60 days return policy,1
+194,Women's Wrist Watch,Womens-Watches,129.99,12.6,3.52,12,Fashion Co.,WOM-FAS-WOM-194,1,1 year warranty,Ships in 2 weeks,In Stock,No return policy,5
