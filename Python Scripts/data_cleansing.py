@@ -1,7 +1,14 @@
+from pathlib import Path
+
 import pandas as pd
 
+PROJECT_DIR = Path(__file__).resolve().parent.parent
+RAW_DIR = PROJECT_DIR / "raw_data"
+CLEAN_DIR = PROJECT_DIR / "clean_data"
+
+
 def clean_products():
-    df = pd.read_csv("raw_products.csv")
+    df = pd.read_csv(RAW_DIR / "raw_products.csv")
 
     # Select relevant columns for analysis
     keep_cols = [
@@ -37,12 +44,12 @@ def clean_products():
     df.dropna(subset=["product_id", "title", "price"], inplace=True)
     df.drop_duplicates(subset=["product_id"], inplace=True)
 
-    df.to_csv("cleaned_products.csv", index=False)
+    df.to_csv(CLEAN_DIR / "cleaned_products.csv", index=False)
     print(f"Cleaned products saved: {len(df)} rows")
     return df
 
 def clean_users():
-    df = pd.read_csv("raw_users.csv")
+    df = pd.read_csv(RAW_DIR / "raw_users.csv")
 
     # Extract core demographic and geographic attributes
     keep_cols = [
@@ -73,13 +80,13 @@ def clean_users():
     df.dropna(subset=["user_id", "email"], inplace=True)
     df.drop_duplicates(subset=["user_id"], inplace=True)
 
-    df.to_csv("cleaned_users.csv", index=False)
+    df.to_csv(CLEAN_DIR / "cleaned_users.csv", index=False)
     print(f"Cleaned users saved: {len(df)} rows")
     return df
 
 def clean_carts_and_items(valid_user_ids, valid_product_ids):
-    df_carts = pd.read_csv("raw_carts.csv")
-    df_items = pd.read_csv("raw_cart_items.csv")
+    df_carts = pd.read_csv(RAW_DIR / "raw_carts.csv")
+    df_items = pd.read_csv(RAW_DIR / "raw_cart_items.csv")
 
     # Remove duplicates
     df_carts.drop_duplicates(subset=["cart_id"], inplace=True)
@@ -102,12 +109,13 @@ def clean_carts_and_items(valid_user_ids, valid_product_ids):
         df_carts[col] = df_carts[col].round(2)
     df_items["discounted_total"] = df_items["discounted_total"].round(2)
 
-    df_carts.to_csv("cleaned_carts.csv", index=False)
-    df_items.to_csv("cleaned_cart_items.csv", index=False)
+    df_carts.to_csv(CLEAN_DIR / "cleaned_carts.csv", index=False)
+    df_items.to_csv(CLEAN_DIR / "cleaned_cart_items.csv", index=False)
     print(f"Cleaned carts saved: {len(df_carts)} rows")
     print(f"Cleaned cart items saved: {len(df_items)} rows")
 
 def main():
+    CLEAN_DIR.mkdir(exist_ok=True)
     print("Starting data cleansing...")
     df_prod = clean_products()
     df_user = clean_users()

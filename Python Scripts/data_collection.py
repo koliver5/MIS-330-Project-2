@@ -1,5 +1,11 @@
+from pathlib import Path
+
 import requests
 import pandas as pd
+
+PROJECT_DIR = Path(__file__).resolve().parent.parent
+RAW_DIR = PROJECT_DIR / "raw_data"
+
 
 BASE_URL = "https://dummyjson.com"
 
@@ -12,18 +18,19 @@ def fetch_all_records(endpoint, data_key):
     return payload.get(data_key, [])
 
 def collect_data():
+    RAW_DIR.mkdir(exist_ok=True)
     print("Starting data collection from DummyJSON API...")
 
     # 1. Collect Products
     products_raw = fetch_all_records("products", "products")
     df_products = pd.json_normalize(products_raw)
-    df_products.to_csv("raw_products.csv", index=False)
+    df_products.to_csv(RAW_DIR / "raw_products.csv", index=False)
     print(f"Saved raw_products.csv ({len(df_products)} rows)")
 
     # 2. Collect Users
     users_raw = fetch_all_records("users", "users")
     df_users = pd.json_normalize(users_raw)
-    df_users.to_csv("raw_users.csv", index=False)
+    df_users.to_csv(RAW_DIR / "raw_users.csv", index=False)
     print(f"Saved raw_users.csv ({len(df_users)} rows)")
 
     # 3. Collect Carts & Explode Cart Items
@@ -55,8 +62,8 @@ def collect_data():
     df_carts = pd.DataFrame(cart_headers)
     df_cart_items = pd.DataFrame(cart_items)
 
-    df_carts.to_csv("raw_carts.csv", index=False)
-    df_cart_items.to_csv("raw_cart_items.csv", index=False)
+    df_carts.to_csv(RAW_DIR / "raw_carts.csv", index=False)
+    df_cart_items.to_csv(RAW_DIR / "raw_cart_items.csv", index=False)
     print(f"Saved raw_carts.csv ({len(df_carts)} rows)")
     print(f"Saved raw_cart_items.csv ({len(df_cart_items)} rows)")
     print("Data collection complete.")
