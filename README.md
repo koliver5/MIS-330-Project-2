@@ -3,14 +3,15 @@
 Run the DummyJSON data pipeline from the project root with Python 3.
 
 ```sh
-python3 -m pip install pandas requests
+python3 -m pip install pandas requests seaborn plotly
 python3 "Python Scripts/data_collection.py"
 python3 "Python Scripts/data_cleansing.py"
 python3 "Python Scripts/data_loading.py"
 python3 "Python Scripts/data_analysis.py"
+python3 "Python Scripts/data_visualization.py"
 ```
 
-Collection writes to `raw_data/`, cleansing writes to `clean_data/`, and loading rebuilds the four project tables in `project2.sqlite3`. To analyze the included snapshot, start with the loading step. Analysis prints the results of five SQL queries.
+Collection writes to `raw_data/`, cleansing writes to `clean_data/`, and loading rebuilds the four project tables in `project2.sqlite3`. To analyze the included snapshot, start with the loading step. Analysis prints the results of five SQL queries. Visualization reruns those queries and writes static seaborn charts (`q1`–`q5` PNGs, for the report) and an interactive Plotly page (`dashboard.html`, with a finding under each chart) to `visualizations/`.
 
 ## How cart values are calculated
 
